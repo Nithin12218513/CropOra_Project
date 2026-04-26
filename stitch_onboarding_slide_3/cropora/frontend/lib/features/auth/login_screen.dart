@@ -125,7 +125,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
               const SizedBox(height: 32),
               CustomTextField(
                 controller: _emailController, // Still named emailController for convenience, handles both
-                hint: loc?.emailOrPhone ?? 'Email or Mobile Number',
+                hint: loc?.emailOrPhone ?? 'Email/Mobile Number',
                 prefixIcon: Icons.person_outline,
                 keyboardType: TextInputType.emailAddress, // emailAddress shows both letters and numbers
               ),
